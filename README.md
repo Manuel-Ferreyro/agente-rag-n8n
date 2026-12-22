@@ -6,7 +6,7 @@ Este proyecto es una mesa de ayuda para el área de Soporte IT de Nodo Sur Logí
 
 Hoy los empleados le escriben a IT para preguntar casi siempre lo mismo: la VPN no conecta, olvidaron la contraseña, la impresora no imprime. Un técnico lee cada mensaje, pregunta lo que falta, busca el procedimiento, responde y lo anota. Con un estimado de 12 consultas por día hábil y 12 minutos por cada una, son cerca de 53 horas al mes.
 
-Si el agente resuelve la mitad y el resto llega anotado y explicado (unos 7 minutos cada caso), más 4 horas mensuales para mantener los manuales, el trabajo baja a unas 19 horas. El ahorro es de unas 33 horas por mes, que a USD 10 la hora son USD 334. Descontando unos USD 13 de servidor y API, quedan cerca de USD 320 mensuales.
+Si el agente resuelve la mitad y el resto llega anotado y explicado (unos 7 minutos cada caso), más 4 horas mensuales para mantener los manuales, el trabajo baja a unas 19 horas. El ahorro es de unas 33 horas por mes, que a USD 10 la hora son USD 334. Descontando unos USD 13 de servidor y API, quedan cerca de USD 320 mensuales. Armarlo lleva unas 20 horas (USD 200) considerando el tiempo en recopilar toda la documentación de una empresa real, que se recuperan en el primer mes.
 
 Conviene automatizarlo porque las consultas crecen con cada empleado nuevo y el costo del flujo casi no cambia. Deja de convenir con muy pocas consultas (por debajo de unas 40 al mes el ahorro desaparece), si nadie actualiza los manuales o si la mayoría son fallas físicas que de todas formas requieren un técnico.
 
